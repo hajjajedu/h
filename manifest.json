@@ -1,0 +1,27 @@
+{
+  "name": "نظام تسجيل حضور موظفي قسم تربية الحجاج",
+  "short_name": "حضور تربية الحجاج",
+  "description": "النظام الرسمي لتسجيل حضور موظفي قسم تربية الحجاج — وحدة المتابعة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#042D35",
+  "theme_color": "#063B44",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
